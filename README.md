@@ -13,7 +13,7 @@ CS50AI on edX - https://cs50.edx.org/ai
 | Week | Topic | Projects | Content |
 |---|---|---|---|
 | 0 | Search | [Degrees](projects/0/degrees), [Tic-Tac-Toe](projects/0/tictactoe) | Search Problems, Depth-First Search, Breadth-First Search, Greedy Best-First Search, A* Search, Minimax, Alpha-Beta Pruning |
-| 1 | Knowledge | [minesweeper](projects/1/minesweeper) | Propositional Logic, Entailment, Inference, Model Checking, Resolution, First-Order Logic |
+| 1 | Knowledge | [Knights](projects/1/knights), [Minesweeper](projects/1/minesweeper) | Propositional Logic, Entailment, Inference, Model Checking, Resolution, First-Order Logic |
 | 2 | Uncertainty | ... | Probability, Conditional Probability, Random Variables, Independence, Bayes' Rule, Joint Probability, Bayesian Networks, Sampling, Markov Models, Hidden Markov Models |
 | 3 | Optimization | ... | Local Search, Hill Climbing, Simulated Annealing, Linear Programming, Constraint Satisfaction, Backtracking Search |
 | 4 | Learning | ... | Supervised Learning, Nearest-Neighbor Classification, Perceptron Learning, Support Vector Machines, Regression, Loss Functions, Overfitting, Regularization, Reinforcement Learning, Markov Decision Processes, Q-Learning, Unsupervised Learning, k-means Clustering |
