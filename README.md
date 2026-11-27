@@ -7,6 +7,7 @@ CS50 on edX - https://www.edx.org/cs50
 CS50AI on edX - https://cs50.edx.org/ai  
 
 * [My development notes](https://docs.google.com/document/d/1MoPC95gTWSvpYJuafEXufLsiOsnFecei46ErqHS7GuU)  
+  - How to set up the Python environment, test, and submit  
 
 ## 👉 **Projects**
 
@@ -66,3 +67,9 @@ https://cs50.readthedocs.io/projects/check50/en/latest/index.html
 For Windows users, install it in WSL Ubuntu.  
 
 <img src="https://raw.githubusercontent.com/nov05/pictures/d750ed590281e811db9326cf836a3173bcbe5027/harvard-cs50ai/2026-11-13%2002_27_15-.png" width=800>  
+
+## VS Code configurations
+
+* Configuration file: `.vscode` -> settings.json  
+  - **PowerShell:** Automatically activates the Conda environment `(cs50ai)`.
+  - **Ubuntu (WSL):** Automatically navigates to the project directory and activates the Python virtual environment `(.venv)`.

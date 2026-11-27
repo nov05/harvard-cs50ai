@@ -1,0 +1,3 @@
+source "$HOME/.bashrc"
+cd /mnt/d/github/harvard-cs50ai
+source .venv/bin/activate
