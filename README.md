@@ -36,15 +36,13 @@ harvard-cs50ai/
 │   │   ├── degrees/
 │   │   └── tictactoe/
 │   ├── 1/
-│   │   ├── minesweeper/
-│   │   └── ...
+│   │   ├── knights/
+│   │   └── minesweeper/
 │   └── ...
 └── data/
     ├── degrees/
     │   ├── large/
     │   └── small/
-    ├── tictactoe/
-    ├── minesweeper/
     └── ...
 ```
 
@@ -68,8 +66,9 @@ For Windows users, install it in WSL Ubuntu.
 
 <img src="https://raw.githubusercontent.com/nov05/pictures/d750ed590281e811db9326cf836a3173bcbe5027/harvard-cs50ai/2026-11-13%2002_27_15-.png" width=800>  
 
-## VS Code configurations
 
-* Configuration file: `.vscode` -> settings.json  
+## **VS Code configurations**
+
+* Configuration file: `.vscode` -> `settings.json` and `ubuntu-wsl-terminal.rc`   
   - **PowerShell:** Automatically activates the Conda environment `(cs50ai)`.
   - **Ubuntu (WSL):** Automatically navigates to the project directory and activates the Python virtual environment `(.venv)`.

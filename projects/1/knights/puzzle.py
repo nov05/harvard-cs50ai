@@ -13,8 +13,9 @@ CKnave = Symbol("C is a Knave")
 # A says "I am both a knight and a knave."
 knowledge0 = And(
     # TODO
-    Or(AKnight, AKnave),
-    Not(And(AKnight, AKnave)),
+    # Or(AKnight, AKnave),
+    # Not(And(AKnight, AKnave)),
+    Biconditional(AKnight, Not(AKnave)),
     # Implication(AKnight, And(AKnight, AKnave)),
     # Implication(AKnave, Not(And(AKnight, AKnave))),
     Biconditional(AKnight, And(AKnight, AKnave)),
@@ -25,10 +26,12 @@ knowledge0 = And(
 # B says nothing.
 knowledge1 = And(
     # TODO
-    Or(AKnight, AKnave),
-    Not(And(AKnight, AKnave)),
-    Or(BKnight, BKnave),
-    Not(And(BKnight, BKnave)),
+    # Or(AKnight, AKnave),
+    # Not(And(AKnight, AKnave)),
+    # Or(BKnight, BKnave),
+    # Not(And(BKnight, BKnave)),
+    Biconditional(AKnight, Not(AKnave)),
+    Biconditional(BKnight, Not(BKnave)),
     # Implication(AKnight, And(AKnave, BKnave)),
     # Implication(AKnave, Not(And(AKnave, BKnave))),
     Biconditional(AKnight, And(AKnave, BKnave)),
@@ -39,10 +42,12 @@ knowledge1 = And(
 # B says "We are of different kinds."
 knowledge2 = And(
     # TODO
-    Or(AKnight, AKnave),
-    Not(And(AKnight, AKnave)),
-    Or(BKnight, BKnave),
-    Not(And(BKnight, BKnave)),
+    # Or(AKnight, AKnave),
+    # Not(And(AKnight, AKnave)),
+    # Or(BKnight, BKnave),
+    # Not(And(BKnight, BKnave)),
+    Biconditional(AKnight, Not(AKnave)),
+    Biconditional(BKnight, Not(BKnave)),
     Biconditional(AKnight, Or(And(AKnight, BKnight), And(AKnave, BKnave))),
     Biconditional(BKnight, Or(And(AKnight, BKnave), And(AKnave, BKnight))),
 )
@@ -54,12 +59,15 @@ knowledge2 = And(
 # C says "A is a knight."
 knowledge3 = And(
     # TODO
-    Or(AKnight, AKnave),
-    Not(And(AKnight, AKnave)),
-    Or(BKnight, BKnave),
-    Not(And(BKnight, BKnave)),
-    Or(CKnight, CKnave),
-    Not(And(CKnight, CKnave)),
+    # Or(AKnight, AKnave),
+    # Not(And(AKnight, AKnave)),
+    # Or(BKnight, BKnave),
+    # Not(And(BKnight, BKnave)),
+    # Or(CKnight, CKnave),
+    # Not(And(CKnight, CKnave)),
+    Biconditional(AKnight, Not(AKnave)),
+    Biconditional(BKnight, Not(BKnave)),
+    Biconditional(CKnight, Not(CKnave)),
     Biconditional(AKnight, Or(AKnight, AKnave)),
     Biconditional(BKnight, Biconditional(AKnight, AKnave)),
     Biconditional(BKnight, CKnave),
